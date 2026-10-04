@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website — Shraddha Dubey</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav>
+    <a href="#home" class="logo">Shraddha Dubey</a>
+    <ul class="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#Experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <i class='bx bx-menu-left' id="menu"></i>
+    <a href="#contact" class="btn">Contact Me</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <img src="shraa.jpeg.jpeg" alt="Shraddha">
+    <div class="info-box">
+      <h1><span>Hello, I’m Shraddha Dubey</span></h1>
+      <h3><span>Aspiring Full Stack Developer</span> based in India</h3>
+      <p>
+        I am a passionate science student who believes in the power of technology.  
+        I am an aspiring full stack developer, eager to create responsive and user-friendly web applications.  
+        I enjoy learning new technologies, solving problems, and continuously improving my skills.
+      </p>
+    </div>
+    <div class="btn-box">
+      <div class="btn">Reach Out</div>
+      <div class="btn">Contact Me</div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about-box">
+      <div class="about-info">
+        <h1><span>About Me</span></h1>
+        <p>
+          I am a dedicated student from a science background with a strong passion for technology and web development.  
+          I have hands-on experience in HTML, CSS, JavaScript, React, MongoDB, and MySQL.  
+          My goal is to design and develop responsive, creative, and efficient websites that provide seamless user experience.
+        </p>
+      </div>
+      <h2><span>Skills</span></h2>
+      <div class="skills">
+        <ul>
+          <li><span><i class='bx bx-chevron-right'></i> HTML</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> CSS</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> JavaScript</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> ReactJs</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> MongoDB</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> MySQL</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> Python</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> WordPress</span></li>
+          <li><span><i class='bx bx-chevron-right'></i> Canva</span></li>
+          
+        </ul>
+      </div>
+    </div>
+    <img src="shraa.jpeg.jpeg" alt="Shraddha">
+  </section>
+
+  <!-- Experience Section -->
+  <section id="Experience">
+    <h1 class="header"><span>Experience</span></h1>
+    <div class="Experience-container">
+      <div class="box">
+        <h1><span>Frontend Developer</span></h1>
+        <p>
+          I worked at <strong>CodeAlpha</strong> for 2 months as a Frontend Developer.  
+          During this internship, I used UI/UX design principles to create visually appealing websites,  
+          ensured responsiveness for different devices, and applied my skills in HTML, CSS, and JavaScript to develop functional web pages.
+        </p>
+        <img src="front.jpeg.jpeg" alt="Frontend Experience">
+      </div>
+    </div>
+  </section>
+  <section id="Experience">
+  <div class="Experience-container">
+      <div class="box">
+        <h1><span>Data Analyst</span></h1>
+        <p>
+          I worked at <strong>VAS Spectrometer PVT Ltd</strong> for 2 months as a Data Analyst.  
+          During this internship, VAS Spectrometer Pvt. Ltd.Gaining hands-on experience in Power BI, data visualization, 
+          dashboard development, and data analysis. VAS Spectrometer Pvt. Ltd.
+        </p>
+        <img src="image.png" alt="Data Analyst Experience">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h1 class="header"><span>Contact</span></h1>
+    <form action="#">
+      <div class="input-box">
+        <span>Full Name</span>
+        <input type="text" placeholder="Enter Your Full Name">
+      </div>
+      <div class="input-box">
+        <span>Your Email</span>
+        <input type="email" placeholder="Enter Your Email">
+      </div>
+      <div class="input-box">
+        <span>Your Message</span>
+        <textarea placeholder="Enter Your Message"></textarea>
+      </div>
+      <div class="btn">Submit</div>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="col-left">
+      <div class="col-box">
+        <i class='bx bx-map'></i>
+        <span>Mumbai-400037, India</span>
+      </div>
+      <div class="col-box">
+        <i class='bx bx-envelope'></i>
+        <span>shraddhadubey732005@gmail.com</span>
+      </div>
+      
+    </div>
+    <div class="col-right">
+      <span>Connect with Me</span>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/shraddha-dubey-a43102322" target="_blank"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com/shraddhadubey21" target="_blank"><i class='bx bxl-github'></i></a>
+      </div>
+      <p>
+        I am always open to collaborating on interesting projects, exploring new technologies,  
+        and connecting with like-minded people in the tech community.  
+        Feel free to reach out via LinkedIn, GitHub, or email!
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const menu = document.querySelector("#menu");
+    const links = document.querySelector(".links");
+    menu.onclick = () => {
+      links.classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>
